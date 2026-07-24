@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inzara</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/./assets/css/home.css">
+</head>
+<body>
+    <div id="preloader">
+        <div class="loader">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <header>
+
+        <section id="top-bar">
+            <div class="nav-container">
+
+                <div class="logo-area">
+                    <a href="home.html"><img src="~/./assets/images/logo-isle2.jpg" alt="xsdcf"></a>
+                </div>
+
+                <div class="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+
+                <nav class="menu-list">
+                    <ul>
+                        <li><a href="home.html" class="active">Ana Səhifə</a></li>
+                        <li><a href="about.html">Haqqımızda</a></li>
+                        <li><a href="services.html">Xidmətlər</a></li>
+                        <li><a href="shop.html">Məhsullar</a></li>
+                        <li><a href="blog.html">Bloq</a></li>
+                        <li><a href="contact.html">Əlaqə</a></li>
+                    </ul>
+                </nav>
+
+                <div class="icons">
+                    <a href="#" class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+
+                    <!-- USER DROPDOWN -->
+                    <div class="user-dropdown">
+                        <a href="#" id="user-icon"><i class="fa-regular fa-user"></i></a>
+
+                        <ul class="dropdown-menu">
+                            <li><a href="login.html">Login</a></li>
+                            <li><a href="register.html">Register</a></li>
+                            <li><a href="#">Logout</a></li>
+                        </ul>
+                    </div>
+
+                    <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+
+                    <div id="search-bar" class="search-bar">
+                        <div class="search-container">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" placeholder="SEARCH...">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </header>
+        @RenderBody()
+    <footer>
+        <section id="footer">
+            <div class="footer-container">
+
+                <div class="footer-top">
+                    <div class="footer-text">
+                        <h2>Potensialı Qaldırmaq<br>Xəyalları Birlikdə Qurmaq</h2>
+                    </div>
+
+                    <div class="footer-address">
+                        <h3>Ünvan :</h3>
+                        <p>1080 Brickell Ave</p>
+                        <p>Miami - Florida</p>
+                        <p>U.S. of America</p>
+
+                        <div class="footer-socials">
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-contact">
+                        <h3>Əlaqə :</h3>
+                        <a href="mailto:info@email.com" class="footer-email">inzara@email.com</a>
+                        <p class="footer-phone">+ 01 4656878</p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="footer-links">
+                        <a href="#">Ortaqlıqlar</a>
+                        <span>•</span>
+                        <a href="#">Müştəri Dəstəyi</a>
+                        <span>•</span>
+                        <a href="#">Gizlilik Siyasəti</a>
+                    </div>
+
+                    <div class="footer-payments">
+                        <img src="~/./assets/images/download (6).svg" alt="Visa">
+                        <img src="~/./assets/images/download (2).svg" alt="PayPal">
+                        <img src="~/./assets/images/download (3).svg" alt="MasterCard">
+                        <img src="~/./assets/images/download (4).svg" alt="Stripe">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </footer>
+    <script src="~/./assets/js/home.js"></script>
+</body>
+</html>

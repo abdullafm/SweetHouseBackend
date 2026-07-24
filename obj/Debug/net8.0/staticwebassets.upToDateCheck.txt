@@ -1,0 +1,226 @@
+wwwroot\assets\css\about.css
+wwwroot\assets\css\blog.css
+wwwroot\assets\css\blogdetail.css
+wwwroot\assets\css\contact.css
+wwwroot\assets\css\home.css
+wwwroot\assets\css\login.css
+wwwroot\assets\css\register.css
+wwwroot\assets\css\services.css
+wwwroot\assets\css\shop.css
+wwwroot\assets\css\shopdetail.css
+wwwroot\assets\images\11-12 - Copy.jpg
+wwwroot\assets\images\11-12.jpg
+wwwroot\assets\images\11-13 - Copy.jpg
+wwwroot\assets\images\11-13.jpg
+wwwroot\assets\images\11-14.jpg
+wwwroot\assets\images\11-15.jpg
+wwwroot\assets\images\11-16.jpg
+wwwroot\assets\images\6_Confetti_WC_Pink_0045_1280x.webp
+wwwroot\assets\images\6_Confetti_WC_Pink_0045_1_92b47320-aa53-4f5a-855c-ebed34c63fe3_1194x.webp
+wwwroot\assets\images\6_Confetti_WC_Pink_0045_1_92b47320-aa53-4f5a-855c-ebed34c63fe3_240x.avif
+wwwroot\assets\images\6__Double_Choc_WC_0174_1280x.webp
+wwwroot\assets\images\a1.jpg
+wwwroot\assets\images\a2.jpg
+wwwroot\assets\images\a3.jpg
+wwwroot\assets\images\a4.jpg
+wwwroot\assets\images\aa1.jpg
+wwwroot\assets\images\about.jpg
+wwwroot\assets\images\avatar-03-rdyqpqo9pqxj57yet0qrhknrcexfb0hb5dzivob6j4.jpg
+wwwroot\assets\images\b.jpg
+wwwroot\assets\images\banner.jpg
+wwwroot\assets\images\bannerr.jpg
+wwwroot\assets\images\bb.jpg
+wwwroot\assets\images\bbb.jpg
+wwwroot\assets\images\blog.jpg
+wwwroot\assets\images\blog1.jpg
+wwwroot\assets\images\blog2.jpg
+wwwroot\assets\images\blogg.jpg
+wwwroot\assets\images\blogg1.jpg
+wwwroot\assets\images\blogg2.jpg
+wwwroot\assets\images\blogg3.jpg
+wwwroot\assets\images\blogg4.jpg
+wwwroot\assets\images\bloggg.jpg
+wwwroot\assets\images\bloggg2.jpg
+wwwroot\assets\images\bloggg3.jpg
+wwwroot\assets\images\bloggg33.jpg
+wwwroot\assets\images\c.jpg
+wwwroot\assets\images\cacac.jpg
+wwwroot\assets\images\cake maker.jpg
+wwwroot\assets\images\cake-1.jpg
+wwwroot\assets\images\cake-2.jpg
+wwwroot\assets\images\cake-3 - Copy.jpg
+wwwroot\assets\images\cake-3.jpg
+wwwroot\assets\images\cake-4 - Copy.jpg
+wwwroot\assets\images\cake-4.jpg
+wwwroot\assets\images\cake-5 - Copy.jpg
+wwwroot\assets\images\cake-5.jpg
+wwwroot\assets\images\cake-6.jpg
+wwwroot\assets\images\cake-7.jpg
+wwwroot\assets\images\cake22.jpg
+wwwroot\assets\images\cake23.jpg
+wwwroot\assets\images\cake24.jpg
+wwwroot\assets\images\cake34.jpg
+wwwroot\assets\images\cakeeeeee.webp
+wwwroot\assets\images\cakk.jpg
+wwwroot\assets\images\cakkk.jpg
+wwwroot\assets\images\cb.jpg
+wwwroot\assets\images\cc.jpg
+wwwroot\assets\images\cca.jpg
+wwwroot\assets\images\ccake.webp
+wwwroot\assets\images\ccake2.webp
+wwwroot\assets\images\ccake3.webp
+wwwroot\assets\images\ccc.jpg
+wwwroot\assets\images\ceff.jpg
+wwwroot\assets\images\ch.jpg
+wwwroot\assets\images\clear-01-1.jpg
+wwwroot\assets\images\clear-02-1 (1).jpg
+wwwroot\assets\images\clear-02-1.jpg
+wwwroot\assets\images\clear-03-1.jpg
+wwwroot\assets\images\clear-03.jpg
+wwwroot\assets\images\conn.jpg
+wwwroot\assets\images\download (1).svg
+wwwroot\assets\images\download (2).svg
+wwwroot\assets\images\download (3).svg
+wwwroot\assets\images\download (4).svg
+wwwroot\assets\images\download (5).svg
+wwwroot\assets\images\download (6).svg
+wwwroot\assets\images\download.svg
+wwwroot\assets\images\e.jpg
+wwwroot\assets\images\e2.jpg
+wwwroot\assets\images\e3.jpg
+wwwroot\assets\images\e4.jpg
+wwwroot\assets\images\e5.jpg
+wwwroot\assets\images\e6.jpg
+wwwroot\assets\images\e7.jpg
+wwwroot\assets\images\facebok.svg
+wwwroot\assets\images\focus-002.jpg
+wwwroot\assets\images\focus-01-768x512.jpg
+wwwroot\assets\images\focus-01.jpg
+wwwroot\assets\images\focus-02.jpg
+wwwroot\assets\images\focus-022.jpg
+wwwroot\assets\images\focus-023.jpg
+wwwroot\assets\images\focus-04.jpg
+wwwroot\assets\images\focus-05-1536x1024.jpg
+wwwroot\assets\images\focus-06.jpg
+wwwroot\assets\images\focus-07 (1).jpg
+wwwroot\assets\images\focus-07 (2).jpg
+wwwroot\assets\images\focus-07 (3).jpg
+wwwroot\assets\images\focus-07.jpg
+wwwroot\assets\images\focus-08 (1).jpg
+wwwroot\assets\images\focus-09.jpg
+wwwroot\assets\images\focus-10.jpg
+wwwroot\assets\images\focus-11.jpg
+wwwroot\assets\images\focus-main.jpg
+wwwroot\assets\images\g.jpg
+wwwroot\assets\images\Grop_Shot_25328.webp
+wwwroot\assets\images\h.jpg
+wwwroot\assets\images\hh.jpg
+wwwroot\assets\images\i.jpg
+wwwroot\assets\images\ice1.webp
+wwwroot\assets\images\ice2.webp
+wwwroot\assets\images\ice3.webp
+wwwroot\assets\images\iconwhite-01.png
+wwwroot\assets\images\iconwhite-02.png
+wwwroot\assets\images\iconwhite-05.png
+wwwroot\assets\images\img-3.webp
+wwwroot\assets\images\img-4.webp
+wwwroot\assets\images\img-5.webp
+wwwroot\assets\images\img-6.webp
+wwwroot\assets\images\imgg-1.webp
+wwwroot\assets\images\imgg-2.webp
+wwwroot\assets\images\ink.svg
+wwwroot\assets\images\inzaara.jpg
+wwwroot\assets\images\inzara.jpg
+wwwroot\assets\images\j.jpg
+wwwroot\assets\images\jj.jpg
+wwwroot\assets\images\k.jpg
+wwwroot\assets\images\latest-1.jpg
+wwwroot\assets\images\latest-2.jpg
+wwwroot\assets\images\latest-3.jpg
+wwwroot\assets\images\LOGINNN.jpg
+wwwroot\assets\images\logo-1.png
+wwwroot\assets\images\logo-33.png
+wwwroot\assets\images\logo-isle1.jpg
+wwwroot\assets\images\logo-isle2.jpg
+wwwroot\assets\images\logo2.png
+wwwroot\assets\images\logoo1.png
+wwwroot\assets\images\m.jpg
+wwwroot\assets\images\magnolia.webp
+wwwroot\assets\images\magnoliabakery.webp
+wwwroot\assets\images\n.jpg
+wwwroot\assets\images\new.jpg
+wwwroot\assets\images\nn.jpg
+wwwroot\assets\images\p.jpg
+wwwroot\assets\images\parallax-01.jpg
+wwwroot\assets\images\parallax-02.jpg
+wwwroot\assets\images\parallax-03 (1).jpg
+wwwroot\assets\images\parallax-03 (2).jpg
+wwwroot\assets\images\parallax-03.jpg
+wwwroot\assets\images\pexels-alleksana-6431579.jpg
+wwwroot\assets\images\pexels-dreamcatchlight-4722013.jpg
+wwwroot\assets\images\pexels-dreamcatchlight-4722019.jpg
+wwwroot\assets\images\pinterest1.jpg
+wwwroot\assets\images\pinterestt1.jpg
+wwwroot\assets\images\post-02.jpg
+wwwroot\assets\images\post-03.jpg
+wwwroot\assets\images\post-04.jpg
+wwwroot\assets\images\post-05.jpg
+wwwroot\assets\images\post-1.jpg
+wwwroot\assets\images\post-2.jpg
+wwwroot\assets\images\post-3.jpg
+wwwroot\assets\images\post-6.jpg
+wwwroot\assets\images\post4.jpg
+wwwroot\assets\images\post5.jpg
+wwwroot\assets\images\puding1.avif
+wwwroot\assets\images\r.jpg
+wwwroot\assets\images\sekil1.webp
+wwwroot\assets\images\sekil2.webp
+wwwroot\assets\images\service-01.png
+wwwroot\assets\images\service-02.png
+wwwroot\assets\images\service-03.png
+wwwroot\assets\images\service-04.png
+wwwroot\assets\images\service-05.png
+wwwroot\assets\images\service-06.png
+wwwroot\assets\images\slide-03.jpg
+wwwroot\assets\images\son1.jpg
+wwwroot\assets\images\son2.jpg
+wwwroot\assets\images\sonversion.png
+wwwroot\assets\images\sustanibl.jpg
+wwwroot\assets\images\team-03.jpg
+wwwroot\assets\images\team-04.jpg
+wwwroot\assets\images\team-08.jpg
+wwwroot\assets\images\team-1.jpg
+wwwroot\assets\images\team-2.jpg
+wwwroot\assets\images\test1.mp4
+wwwroot\assets\images\TORT 20252.jpg
+wwwroot\assets\images\TORT 20253.jpg
+wwwroot\assets\images\TORT 20254.jpg
+wwwroot\assets\images\tort1.jpg
+wwwroot\assets\images\tort2.jpg
+wwwroot\assets\images\TORT20251.jpg
+wwwroot\assets\images\tort3.jpg
+wwwroot\assets\images\tortt1.jpg
+wwwroot\assets\images\tortt2.jpg
+wwwroot\assets\images\tviteer.svg
+wwwroot\assets\images\user1.jpg
+wwwroot\assets\images\user12345.jpg
+wwwroot\assets\images\user2.jpg
+wwwroot\assets\images\user5.jpg
+wwwroot\assets\images\vertical-01.jpg
+wwwroot\assets\images\vertical-02.jpg
+wwwroot\assets\images\vertical-03.jpg
+wwwroot\assets\images\vertical-04.jpg
+wwwroot\assets\images\w.jpg
+wwwroot\assets\images\w1.jpg
+wwwroot\assets\js\about.js
+wwwroot\assets\js\blog.js
+wwwroot\assets\js\blogdetail.js
+wwwroot\assets\js\contact.js
+wwwroot\assets\js\home.js
+wwwroot\assets\js\login.js
+wwwroot\assets\js\services.js
+wwwroot\assets\js\shodetail.js
+wwwroot\assets\js\shop.js
+wwwroot\assets\videos\cake.mp4
+wwwroot\assets\videos\video.mp4
+wwwroot\assets\videos\video2.mp4

@@ -1,0 +1,357 @@
+﻿@model HomesVM
+<main>
+    <section class="main-intro">
+        <div class="intro-box">
+            <div class="intro-content">
+                @foreach(var item in Model.Sliders)
+                {
+                    <div class="slide" style="background-image: url('./assets/images/@item.ImageUrl');">
+                        <h2>@item.Text</h2>
+                        <p>@item.
+                        </p>
+                        <a href="contact.html" class="intro-btn">Əlaqə</a>
+                    </div>
+                }
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="services-container">
+
+            <div class="services-header">
+                <p class="services-subtitle">Bütün Xidmətlər</p>
+                <h2 class="services-title">Şirniyyat Dünyamızı Araşdır</h2>
+                <p class="services-text">
+                    Xidmətlərimizlə mükəmməlliyi kəşf edin
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-box">
+                    <img src="./assets/images/service-01.png" alt="Customer Assistance" class="service-icon">
+                    <h3 class="service-title">Müştəri Dəstəyi</h3>
+                    <p class="service-desc">Hər ehtiyacınız üçün xüsusi dəstək.</p>
+                </div>
+
+                <div class="service-box">
+                    <img src="./assets/images/service-02.png" alt="Strategic Consulting" class="service-icon">
+                    <h3 class="service-title">Strateji Məsləhət</h3>
+                    <p class="service-desc">Məqsədlərə çatmaq üçün peşəkar rəhbərlik.</p>
+                </div>
+
+                <div class="service-box">
+                    <img src="./assets/images/service-03.png" alt="Innovative Solutions" class="service-icon">
+                    <h3 class="service-title">İnnovativ Həllər</h3>
+                    <p class="service-desc">Yaradıcı problemlərin həlli.</p>
+                </div>
+
+                <div class="service-box">
+                    <img src="./assets/images/service-04.png" alt="Quality Assurance" class="service-icon">
+                    <h3 class="service-title">Keyfiyyətə Zəmanət</h3>
+                    <p class="service-desc">Dəqiq yoxlamalar və balanslı yanaşma.</p>
+                </div>
+
+                <div class="service-box">
+                    <img src="./assets/images/service-05.png" alt="Marketing Strategies" class="service-icon">
+                    <h3 class="service-title">Marketinq Strategiyaları</h3>
+                    <p class="service-desc">Nəticəyə yönəlmiş kampaniyalar.</p>
+                </div>
+
+
+                <div class="service-box">
+                    <img src="./assets/images/service-06.png" alt="Financial Planning" class="service-icon">
+                    <h3 class="service-title">Maliyyə Planlaması</h3>
+                    <p class="service-desc">Sizə uyğun peşəkar maliyyə rəhbərliyi.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="business">
+        <div class="container">
+
+            <div class="image-box">
+                <video id="businessVideo">
+                    <source src="./assets/videos/cake.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+
+                <div class="play-btn" id="playButton">▶</div>
+                <div class="close-bt" id="closeButton" style="display:none;"></div>
+            </div>
+
+        
+        
+
+
+
+            <div class="content-box">
+                <h2>Biznesdən Daha Çox Sadiqlik</h2>
+                <p>
+                    Biz etdiyimiz hər işdə mükəmməlliyə sadiqik. İnnovasiyaya olan ehtirasımız və yüksək dəyər təqdim etmə
+                    öhdəliyimizlə, bütün ehtiyaclarınız üçün etibarlı tərəfdaş olmağa çalışırıq. Uğurun yalnız mənfəət
+                    olmadığını, dünyaya gətirdiyimiz müsbət dəyişikliklərlə ölçüldüyünə inanırıq. Sadiq komandamızdan qabaqcıl
+                    həllərimizə qədər hər şey sizin üçün hazırlanır.
+                </p>
+
+                <div class="list-box">
+                    <ul>
+                        <li>Biz bütün ehtiyacları dinləyirik</li>
+                        <li>Peşəkar ekspert komandası</li>
+                    </ul>
+                    <ul>
+                        <li>Həmişə yenilənən həllər</li>
+                        <li>Sarsılmaz öhdəlik</li>
+                    </ul>
+                </div>
+                <a href="services.html" class="action-btn">BUGÜN HƏRƏKƏT ET!</a>
+
+
+            </div>
+
+            <div class="side-box">
+                <div class="side-item">
+                    <img src="./assets/images/iconwhite-01.png" alt="Quality Assurance">
+                    <p>Keyfiyyətə Zəmanət</p>
+                </div>
+                <div class="side-item">
+                    <img src="./assets/images/iconwhite-02.png" alt="Customer-Centric">
+                    <p>Müştəriyə Yönəlik</p>
+                </div>
+                <div class="side-item">
+                    <img src="./assets/images/iconwhite-05.png" alt="Reliability and Trust">
+                    <p>Etibarlılıq və Güvən</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="service-strategy">
+        <div class="strategy-container">
+            <div class="strategy-title">
+                <h4>Təcrübələr yaradırıq ki, nəticə versin</h4>
+                <h2>Xidmət Strategiyası</h2>
+            </div>
+            <div class="strategy-images">
+                <div class="left-image">
+                    <img src="./assets/images/tortt1.jpg" alt="left-img">
+                </div>
+                <div class="image-text">
+                    <img src="./assets/images/cake23.jpg" alt="right-img">
+                    <p class="text">
+                        Xüsusi günlərinizi daha da şirin etmək bizim işimizdir. Ad günlərindən toy masalarına qədər — hər tortumuz mövsümün ən təzə məhsulları ilə, unikal dizaynla hazırlanır.
+                    </p>
+                    <a href="contact.html" class="link-button">Ətraflı</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="many-images">
+        <div class="four-part">
+            <div class="img-item">
+                <img src="./assets/images/cake24.jpg" alt="first-img">
+                <h4>Mükəmməllik Yaratmaq</h4>
+                <p>Biz yalnız mükəmməllik təqdim edirik və hər bir layihə bir şahəsərə çevrilir.</p>
+            </div>
+            <div class="img-item">
+                <img src="./assets/images/cake maker.jpg" alt="second-img">
+                <h4>Ustalıq Göstərmək</h4>
+                <p>Yaradıcılıq, keyfiyyət və nəticə — hamısı bir arada.</p>
+            </div>
+            <div class="img-item">
+                <img src="./assets/images/c.jpg" alt="third-img">
+                <h4>Nəticə Öncəliyi</h4>
+                <p>Gözləntiləri aşan nəticələr üçün çalışırıq.</p>
+            </div>
+            <div class="img-item">
+                <img src="./assets/images/cca.jpg" alt="fourth-img">
+                <h4>Peşəkar Yanaşma</h4>
+                <p>Sənətkarlıqla hazırlanmış mükəmməllik.</p>
+            </div>
+        </div>
+    </section>
+    <section id="custom-think">
+        <div class="customer-container">
+            <p>Müştəri Səsləri</p>
+            <h2>Məmnun Müştərilərimizi<br> Kəşf Edin</h2>
+
+            <!-- Slider -->
+            <div class="slider">
+                <div class="slides-track">
+                    <div class="slide">
+                        <div class="img-text">
+                            <div class="image">
+                                <img src="./assets/images/sonversion.png" alt="img-first">
+                            </div>
+                            <div class="about">
+                                <p class="cv-text">Sizinlə işləməyə yeni başlamışam və artıq müsbət dəyişikliklər görürəm…</p>
+                                <p class="cv-name">İntizar Sadmanli</p>
+                                <p class="cv-location">Bakı</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slide">
+                        <div class="img-text">
+                            <div class="image">
+                                <img src="./assets/images/user1.jpg" alt="img-second">
+                            </div>
+                            <div class="about">
+                                <p class="cv-text">Buradakı xidmətlər mənim gözləntilərimi üstələdi, çox məmnunam!</p>
+                                <p class="cv-name">Aysel Məmmədova</p>
+                                <p class="cv-location">Gəncə</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slide">
+                        <div class="img-text">
+                            <div class="image">
+                                <img src="./assets/images/user12345.jpg" alt="img-third">
+                            </div>
+                            <div class="about">
+                                <p class="cv-text">Əla təcrübə! Hər şey zamanında və keyfiyyətli oldu.</p>
+                                <p class="cv-name">Elvin Rzayev</p>
+                                <p class="cv-location">Sumqayıt</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dotlar -->
+            <div class="dot-elements">
+                <span class="dot dot-active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="collection-img">
+        <div class="projects-container">
+
+            <div class="project-left">
+                <img src="./assets/images/a4.jpg" alt="first-img">
+                <div class="text">
+                    <h3>Daha Ətraflı Kəşf Et</h3>
+                    <p>
+                        Bu eksklüziv təqdimatda, həvəsimizi və mükəmməlliyə sadiqliyimizi əks etdirən unikal bir layihəni nümayiş
+                        etdiririk
+                    </p>
+                    <a href="shop.html">
+                        <button>Detallara Bax</button>
+                    </a>
+                </div>
+            </div>
+
+
+
+            <div id="collection-img">
+                <div class="project-center">
+                    <div class="project-img"><img src="./assets/images/a2.jpg" alt="img1"></div>
+                    <div class="project-img"><img src="./assets/images/a3.jpg" alt="img2"></div>
+
+                    <div class="arrow left">&#10094;</div>
+                    <div class="arrow right">&#10095;</div>
+                </div>
+            </div>
+
+            <div class="project-right">
+                <h3>İnnovasiya Səyahəti</h3>
+                <a href="contact.html">
+                    <button>Bizimlə Əlaqə Saxlayın</button>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="numbers">
+        <div class="number-item">
+            <h2 data-target="84">0</h2>
+            <p><span>Yeni</span> Maraqlı Layihələr</p>
+        </div>
+        <div class="number-item">
+            <h2 data-target="12">0</h2>
+            <p><span>Yaxşı</span> Əməkdaşlar</p>
+        </div>
+        <div class="number-item">
+            <h2 data-target="67">0</h2>
+            <p><span>Hədəf</span> Çatıldı</p>
+        </div>
+        <div class="number-item">
+            <h2 data-target="12">0</h2>
+            <p><span>Dərin</span> Təhlil</p>
+        </div>
+    </section>
+
+    <section id="latest-posts">
+        <div class="container">
+            <div class="header">
+                <div class="title">
+                    <h2>Son Yazılar</h2>
+                    <p>Mövzuları araşdırmaq, fikirlərimizi paylaşmaq və ideyalar üzrə səyahətdə söhbətləri alovlandırmaq</p>
+                </div>
+
+            </div>
+
+
+            <div class="content">
+                <div class="main-post">
+                    <img src="./assets/images/bloggg.jpg" alt="Sustainability">
+                    <h3>Davamlılıq</h3>
+                    <p>
+                        Bir şüurlu seçim edin və bizimlə birlikdə qayğıkeşlik, etik praktikalar və hamı üçün daha parlaq, davamlı
+                        bir gələcək səyahətinə qoşulun
+                    </p>
+                    <div class="meta">
+                        <span>Noyabr 29, 2023</span>
+
+                    </div>
+                </div>
+
+                <div class="side-posts">
+                    <div class="side-post">
+                        <img src="./assets/images/blogg.jpg" alt="Check Events">
+                        <div class="text">
+                            <h4>Tədbirlərə Bax</h4>
+                            <p>
+                                Həyəcan dolu dünyanı kəşf edin və gələcək tədbirlər, görüşlər, bayramlar və daha çox barədə məlumatlı
+                                olun.
+                            </p>
+                            <span>29 Avqust, 2023</span>
+                        </div>
+                    </div>
+
+                    <div class="side-post">
+                        <img src="./assets/images/blogg3.jpg" alt="Meet the Staff">
+                        <div class="text">
+                            <h4>Komanda ilə Tanış Ol</h4>
+                            <p>
+                                Uğurumuzun ürəyini və ruhunu kəşf edin: sədaqətli komandamızı təşkil edən möhtəşəm insanlara daha
+                                yaxından baxış.
+                            </p>
+                            <span>12 Sentyabr, 2023</span>
+                        </div>
+                    </div>
+
+                    <div class="side-post">
+                        <img src="./assets/images/blogg2.jpg" alt="New Website">
+                        <div class="text">
+                            <h4>Yeni Vebsayt</h4>
+                            <p>
+                                Tamamilə yeni vebsaytımızın həyəcan dolu dünyasını kəşf edin – innovasiya, ilham və təcrübələrə
+                                açılan qapınız.
+                            </p>
+                            <span> 12 Mart, 2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
